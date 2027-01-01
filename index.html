@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Livestream clip portfolio</title>
-<meta name="claude:search" content="A short-form video editor's portfolio: ten vertical clips cut from livestreams, podcasts, gaming and sports, each with its view count and a link to watch it on YouTube. Red and white page with large clip pictures. Also a showreel, clip reel or editor resume.">
+<meta name="claude:search" content="A short-form video editor's portfolio: ten vertical clips cut from livestreams, podcasts, gaming and sports, each with its view count and a a player that opens on the page. Red and white page with large clip pictures. Also a showreel, clip reel or editor resume.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#170b0d);--ink:light-dark(#1d0d10,#fff3f1);--soft:light-dark(#ffe3df,#35161b);--red:#c4152f}
@@ -21,26 +21,32 @@ img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14
 .soft{background:var(--soft)}.do{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.do p{margin-top:6px}
 .note{font-size:14px;margin-top:28px;max-width:70ch}
 @media(max-width:620px){.top,.do{grid-template-columns:1fr}.clips{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .in{grid-template-columns:1fr}.hero img{max-width:240px;margin:0}}
+.pic{position:relative;display:block}.pic::after{content:"";position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:#c4152fe6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8.5 5.5v13l10-6.5z'/%3E%3C/svg%3E") center/34px no-repeat}
+.hero .pic{max-width:340px;margin:auto}
+dialog{border:0;padding:0;background:none;color:#fff;margin:auto;max-width:none;max-height:none;width:min(94vw,calc((100dvh - 110px)*9/16),460px)}dialog::backdrop{background:#0c0406e6}
+dialog iframe{display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:8px}.bar a{padding:10px 0}.bar button{font:600 16px Archivo,Arial,sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:22px;background:#fff;color:#1d0d10;cursor:pointer}.bar button:focus-visible,.bar a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:620px){.hero .pic{max-width:240px;margin:0}}
 </style></head><body>
 <header class="band hero"><div class="in"><div>
 <h1>I turn long livestreams into Shorts people watch</h1>
 <p>Short-form editor for TikTok, Reels and YouTube Shorts. I find the moment, cut it, caption it, mix the sound and write the title.</p>
 <div class="nums"><div><b>186K</b>views</div><div><b>95</b>Shorts posted</div><div><b>39K</b>best clip</div></div>
-</div><a href="https://www.youtube.com/shorts/OrXjPPXB-Ls"><img src="grandma.jpg" alt="IShowSpeed in a flower vest, with the caption: buy me earmuffs"><p><strong>22K views.</strong> Speed called his grandma because of his earmuffs. Watch the clip</p></a></div></header>
+</div><a href="https://www.youtube.com/shorts/OrXjPPXB-Ls"><span class="pic"><img src="grandma.jpg" alt="IShowSpeed in a flower vest, with the caption: buy me earmuffs"></span><p><strong>22K views.</strong> Speed called his grandma because of his earmuffs. Play clip</p></a></div></header>
 <main>
 <section class="band"><div class="in"><h2>Clips by view count</h2>
 <div class="top">
-<a href="https://www.youtube.com/shorts/wFPltBGPQxc"><b>39K</b><h3>Kai Cenat had the whole multiverse in one room</h3><span>Watch on YouTube</span></a>
-<a href="https://www.youtube.com/shorts/GzjeiaXgfy8"><b>15K</b><h3>“I don't wanna be rude…” Kai Cenat to the Avengers cast</h3><span>Watch on YouTube</span></a>
-<a href="https://www.youtube.com/shorts/wDlhyv0LHq0"><b>8.5K</b><h3>Kai begged the boss of Marvel for a role</h3><span>Watch on YouTube</span></a>
+<a href="https://www.youtube.com/shorts/wFPltBGPQxc"><b>39K</b><h3>Kai Cenat had the whole multiverse in one room</h3><span>Play clip</span></a>
+<a href="https://www.youtube.com/shorts/GzjeiaXgfy8"><b>15K</b><h3>“I don't wanna be rude…” Kai Cenat to the Avengers cast</h3><span>Play clip</span></a>
+<a href="https://www.youtube.com/shorts/wDlhyv0LHq0"><b>8.5K</b><h3>Kai begged the boss of Marvel for a role</h3><span>Play clip</span></a>
 </div>
 <div class="clips">
-<a href="https://www.youtube.com/shorts/F2h77b21klY"><img src="foltyn.jpg" alt="FoltynGaming reacting above GTA 6 gameplay"><h3>Foltyn hung up on Lucia by accident</h3><p>Gaming, facecam and gameplay. 5.1K views</p></a>
-<a href="https://www.youtube.com/shorts/9xHzzehMlfI"><img src="coco.jpg" alt="CoCo Jones doing her makeup, with the caption: to a tailor"><h3>CoCo Jones sewed her maid of honor's dress herself</h3><p>Celebrity vlog. 3.3K views</p></a>
-<a href="https://www.youtube.com/shorts/bIWccltDKHA"><img src="darren.jpg" alt="IShowSpeed in a car with the word Darren in gold"><h3>Speed asks why Korea calls him Darren</h3><p>IRL stream. 2.7K views</p></a>
-<a href="https://www.youtube.com/shorts/paGIw937pqQ"><img src="xqc.jpg" alt="xQc talking to his AI on stream"><h3>“Do your job, I'll do my job.” xQc and his AI</h3><p>Just chatting. 2.3K views</p></a>
-<a href="https://www.youtube.com/shorts/h-9hVe9Mozg"><img src="paul.jpg" alt="Jake Paul and another man on a podcast, both in Santa hats"><h3>Jake Paul says he'd fight anybody, even his own brother</h3><p>Podcast. 2.3K views</p></a>
-<a href="https://www.youtube.com/shorts/u_rVWM-P6DE"><img src="jack.jpg" alt="Motocross rider number 31 on a dirt track"><h3>He's this fast and still not a pro. Jack Pullen #31</h3><p>Sports edit. 1.6K views</p></a>
+<a href="https://www.youtube.com/shorts/F2h77b21klY"><span class="pic"><img src="foltyn.jpg" alt="FoltynGaming reacting above GTA 6 gameplay"></span><h3>Foltyn hung up on Lucia by accident</h3><p>Gaming, facecam and gameplay. 5.1K views</p></a>
+<a href="https://www.youtube.com/shorts/9xHzzehMlfI"><span class="pic"><img src="coco.jpg" alt="CoCo Jones doing her makeup, with the caption: to a tailor"></span><h3>CoCo Jones sewed her maid of honor's dress herself</h3><p>Celebrity vlog. 3.3K views</p></a>
+<a href="https://www.youtube.com/shorts/bIWccltDKHA"><span class="pic"><img src="darren.jpg" alt="IShowSpeed in a car with the word Darren in gold"></span><h3>Speed asks why Korea calls him Darren</h3><p>IRL stream. 2.7K views</p></a>
+<a href="https://www.youtube.com/shorts/paGIw937pqQ"><span class="pic"><img src="xqc.jpg" alt="xQc talking to his AI on stream"></span><h3>“Do your job, I'll do my job.” xQc and his AI</h3><p>Just chatting. 2.3K views</p></a>
+<a href="https://www.youtube.com/shorts/h-9hVe9Mozg"><span class="pic"><img src="paul.jpg" alt="Jake Paul and another man on a podcast, both in Santa hats"></span><h3>Jake Paul says he'd fight anybody, even his own brother</h3><p>Podcast. 2.3K views</p></a>
+<a href="https://www.youtube.com/shorts/u_rVWM-P6DE"><span class="pic"><img src="jack.jpg" alt="Motocross rider number 31 on a dirt track"></span><h3>He's this fast and still not a pro. Jack Pullen #31</h3><p>Sports edit. 1.6K views</p></a>
 </div></div></section>
 <section class="band soft"><div class="in"><h2>What you get from each stream</h2><div class="do">
 <div><h3>The right moments</h3><p>Funny, heated and wholesome parts, including stories that started hours earlier in the stream.</p></div>
@@ -49,4 +55,22 @@ img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14
 <h2 style="margin-top:48px">Channels I run</h2>
 <p><a href="https://www.youtube.com/@PulseCutHQ17">PulseCutHQ</a>, viral streamer moments: 117K views. <a href="https://www.youtube.com/@SixDotClips">Six Dot Clips</a>, GTA 6 and gaming: 28K. <a href="https://www.youtube.com/@ChalkCall">ChalkCall</a>, sports and podcasts: 14K. <a href="https://www.youtube.com/@OhBelaa">OhBelaa</a>, celebrity: 6K.</p>
 <p class="note">View counts read from YouTube on January 1, 2027, and rounded. The totals cover seven channels. These are independent clips and clipping-campaign work; the people shown don't endorse this page. To talk about work, reply to the message this link came in.</p>
-</div></section></main></body></html>
+</div></section></main>
+<dialog id="player" aria-label="Clip player"><div class="bar"><a id="yt" href="https://www.youtube.com/@PulseCutHQ17">Open on YouTube</a><button id="close" type="button">Close</button></div><div id="frame"></div></dialog>
+<script>{
+const box=document.getElementById('player'),frame=document.getElementById('frame'),yt=document.getElementById('yt');
+document.querySelectorAll('a[href*="/shorts/"]').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||!box.showModal)return;
+  e.preventDefault();
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+a.href.split('/shorts/')[1]+'?autoplay=1&playsinline=1&rel=0';
+  f.title=a.querySelector('h3,strong').textContent;
+  f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
+  f.referrerPolicy='strict-origin-when-cross-origin';
+  f.allowFullscreen=true;
+  yt.href=a.href;frame.replaceChildren(f);box.showModal();
+}));
+box.addEventListener('close',()=>frame.replaceChildren());
+box.addEventListener('click',e=>{if(e.target===box)box.close()});
+document.getElementById('close').addEventListener('click',()=>box.close());
+}</script></body></html>
